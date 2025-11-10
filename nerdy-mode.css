@@ -1,0 +1,244 @@
+/* Enhanced Typography & Modern Clean Design */
+
+
+:root {
+    --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', 'Cascadia Code', 'Fira Code', monospace;
+    --color-primary: #4a90e2;
+    --color-primary-dark: #357abd;
+    --color-bg: #ffffff;
+    --color-text: #1a1a1a;
+    --color-border: rgba(0, 0, 0, 0.1);
+    --color-shadow: rgba(0, 0, 0, 0.08);
+    --color-code-bg: rgba(0, 0, 0, 0.05);
+    --border-radius-sm: 4px;
+    --border-radius-md: 6px;
+    --border-radius-lg: 8px;
+    --spacing-xs: 0.5em;
+    --spacing-sm: 0.625em;
+    --spacing-md: 1em;
+    --spacing-lg: 1.5em;
+    --transition-ease: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-bg: #1a1a1a;
+      --color-text: #e0e0e0;
+      --color-border: rgba(255, 255, 255, 0.1);
+      --color-shadow: rgba(0, 0, 0, 0.3);
+      --color-code-bg: rgba(255, 255, 255, 0.05);
+    }
+  }
+  
+  /* Base Reset & Typography */
+  * {
+    box-sizing: border-box !important;
+  }
+  
+  body {
+    font-family: var(--font-primary) !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.01em !important;
+    color: var(--color-text) !important;
+    background-color: var(--color-bg) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600 !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1.2 !important;
+    margin-top: var(--spacing-lg) !important;
+    margin-bottom: var(--spacing-sm) !important;
+    color: inherit !important;
+  }
+  
+  p {
+    margin-bottom: 1.25em !important;
+    max-width: 65ch !important;
+  }
+  
+  
+  /* Enhanced Buttons */
+  button, .button, [role="button"], input[type="button"], input[type="submit"] {
+    padding: var(--spacing-sm) var(--spacing-md) !important;
+    border-radius: var(--border-radius-md) !important;
+    font-weight: 500 !important;
+    transition: var(--transition-ease) !important;
+    box-shadow: 0 1px 3px var(--color-shadow) !important;
+    border: 1px solid var(--color-border) !important;
+    background-color: var(--color-bg) !important;
+    color: var(--color-text) !important;
+    cursor: pointer !important;
+    font-family: inherit !important;
+  }
+  
+  button:hover, .button:hover, [role="button"]:hover, input[type="button"]:hover, input[type="submit"]:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15) !important; /* Keep subtle shadow on hover for consistency */
+  }
+  
+  button:active, .button:active, [role="button"]:active, input[type="button"]:active, input[type="submit"]:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 1px 2px var(--color-shadow) !important;
+  }
+  
+  /* Enhanced Inputs */
+  input[type="text"], input[type="email"], input[type="password"], input[type="search"],
+  textarea, select {
+    padding: var(--spacing-sm) var(--spacing-sm) !important; /* Adjusted for better touch targets */
+    border-radius: var(--border-radius-md) !important;
+    border: 1px solid var(--color-border) !important;
+    transition: var(--transition-ease) !important;
+    font-size: 1em !important;
+    background-color: var(--color-bg) !important;
+    color: var(--color-text) !important;
+    font-family: inherit !important;
+  }
+  
+  input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus,
+  input[type="search"]:focus, textarea:focus, select:focus {
+    outline: none !important;
+    border-color: var(--color-primary) !important;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1) !important;
+  }
+  
+  /* Enhanced Cards & Containers */
+  .card, [class*="card"], article, section, .container {
+    border-radius: var(--border-radius-lg) !important;
+    box-shadow: 0 2px 4px var(--color-shadow) !important;
+    padding: var(--spacing-lg) !important;
+    transition: box-shadow 0.2s ease !important;
+    background-color: var(--color-bg) !important;
+    border: 1px solid var(--color-border) !important;
+  }
+  
+  .card:hover, [class*="card"]:hover, article:hover, section:hover, .container:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+  }
+  
+  /* Enhanced Links */
+  a {
+    color: var(--color-primary) !important;
+    text-decoration: none !important;
+    transition: var(--transition-ease) !important;
+    border-bottom: 1px solid transparent !important;
+  }
+  
+  a:hover {
+    color: var(--color-primary-dark) !important;
+    border-bottom-color: var(--color-primary-dark) !important;
+    text-decoration: none !important; /* No underline on hover for subtlety */
+  }
+  
+  /* Smooth Scrolling */
+  html {
+    scroll-behavior: smooth !important;
+  }
+  
+  /* Enhanced Images */
+  img {
+    border-radius: var(--border-radius-sm) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    box-shadow: 0 1px 3px var(--color-shadow) !important; /* Subtle shadow for images */
+  }
+  
+  /* Nerdy Code Blocks: Enhanced for Developers */
+  code, pre {
+    font-family: var(--font-mono) !important;
+    background: var(--color-code-bg) !important;
+    padding: var(--spacing-xs) var(--spacing-sm) !important;
+    border-radius: var(--border-radius-sm) !important;
+    font-size: 0.9em !important;
+    color: inherit !important;
+    border: 1px solid var(--color-border) !important;
+  }
+  
+  pre {
+    padding: var(--spacing-md) !important;
+    overflow-x: auto !important;
+    border-radius: var(--border-radius-md) !important;
+    margin: var(--spacing-md) 0 !important;
+    white-space: pre-wrap !important; 
+  }
+  
+  /* Enhanced Lists */
+  ul, ol {
+    padding-left: var(--spacing-lg) !important;
+    margin-bottom: var(--spacing-md) !important;
+  }
+  
+  li {
+    margin-bottom: var(--spacing-xs) !important;
+  }
+  
+  /* Better Tables */
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    border-radius: var(--border-radius-md) !important;
+    overflow: hidden !important;
+    background-color: var(--color-bg) !important;
+    box-shadow: 0 1px 3px var(--color-shadow) !important;
+  }
+  
+  th, td {
+    padding: 0.75em 1em !important;
+    border-bottom: 1px solid var(--color-border) !important;
+    text-align: left !important;
+  }
+  
+  th {
+    background: var(--color-code-bg) !important;
+    font-weight: 600 !important;
+  }
+  
+  tr:hover {
+    background: var(--color-code-bg) !important;
+  }
+  
+  /* Subtle Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .card, article, section {
+    animation: fadeIn 0.3s ease-out !important;
+  }
+  
+  /* Better Focus States & Accessibility */
+  *:focus-visible {
+    outline: 2px solid var(--color-primary) !important;
+    outline-offset: 2px !important;
+    border-radius: var(--border-radius-sm) !important;
+  }
+  
+  /* Additional Nerdy Enhancements: Navigation & Footer */
+  nav, footer {
+    padding: var(--spacing-md) !important;
+    background: var(--color-bg) !important;
+    border-top: 1px solid var(--color-border) !important; 
+  }
+  
+  nav ul {
+    list-style: none !important;
+    padding: 0 !important;
+    display: flex !important;
+    gap: var(--spacing-md) !important;
+  }
+  
+  nav li {
+    margin: 0 !important;
+  }
+  
+  /* Responsive Tweaks */
+  @media (max-width: 768px) {
+    h1 { font-size: 1.75em !important; }
+    h2 { font-size: 1.5em !important; }
+    .card, article, section { padding: var(--spacing-md) !important; }
+    button, input { padding: var(--spacing-sm) !important; font-size: 0.95em !important; }
+  }

@@ -1,0 +1,17 @@
+{
+    "manifest_version": 1,
+    "name": "Web Style Tweaker",
+    "version": "1.0",
+    "description": "Adjust and customize website styles - enhance UI, test resilience, and apply accessibility features",
+    "action": {
+      "default_popup": "popup.html",
+      "default_title": "Style Tweaker"
+    },
+    "permissions": ["activeTab", "scripting"],
+    "web_accessible_resources": [
+      {
+        "resources": ["nerdy-mode.css"],
+        "matches": ["<all_urls>"]
+      }
+    ]
+  }
