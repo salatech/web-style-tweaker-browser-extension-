@@ -210,9 +210,17 @@
       }
       if (msg.type === 'CSS_STRESS_GET_STATE') {
         const states = {};
-        // Style-based toggles
-        ['darkMode','focusOutlines','layoutOutlines','hideImages','systemFont','nerdyMode'].forEach(key => {
-          states[key] = !!document.getElementById(STYLE_PREFIX + key);
+        // Style-based toggles - convert camelCase to lowercase to match actual IDs
+        const keyMap = {
+          darkMode: 'darkmode',
+          focusOutlines: 'focusoutlines',
+          layoutOutlines: 'layoutoutlines',
+          hideImages: 'hideimages',
+          systemFont: 'systemfont',
+          nerdyMode: 'nerdymode'
+        };
+        Object.keys(keyMap).forEach(key => {
+          states[key] = !!document.getElementById(STYLE_PREFIX + keyMap[key]);
         });
         sendResponse({ ok: true, states });
         return true;
